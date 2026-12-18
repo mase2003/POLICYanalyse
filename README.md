@@ -54,11 +54,11 @@ github下载地址：(https://github.com/mase2003/POLICYanalyse/)
 
 gitcode下载地址：[https://gitcode.com/mase20030409/POLICYanalyse]
 
-试用地址(支持电脑/ipad/平板访问，页面自适应良好):[http://47.94.17.204/policy/neo4j]
+试用地址(支持电脑/ipad/平板访问，页面自适应良好):[因服务器到期后续会重新上线更新地址]
 
 ## 功能演示
 
-网站宣传视频地址：[]
+网站宣传视频地址：[【课题研究缺数据？政策分析系统源码分享-哔哩哔哩】 https://b23.tv/GAT6OkA]
 
 ## 快速启动
 
